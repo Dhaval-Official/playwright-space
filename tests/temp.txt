@@ -1,0 +1,2 @@
+1) <img alt="Playwright logo" src="/img/playwright-logo.svg" class="themedComponent_mlkZ themedComponent--light_NVdE"/> aka getByRole('link', { name: 'Playwright logo Playwright' })
+2) <img alt="Playwright logo" src="/img/playwright-logo.svg" class="themedComponent_mlkZ themedComponent--dark_xIcU"/> aka getByRole('link', { name: 'Playwright logo Playwright' })

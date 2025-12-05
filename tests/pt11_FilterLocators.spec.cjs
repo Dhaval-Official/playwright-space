@@ -1,6 +1,6 @@
 const {test, expect} = require('@playwright/test')
 
-test('testing Xpath&CssSelector', async({page}) => {
+test('testing Filter basic', async({page}) => {
     await page.goto('https://www.saucedemo.com/') 
     await page.getByPlaceholder('Username').fill("standard_user");
     await page.getByPlaceholder('Password').fill("secret_sauce");
